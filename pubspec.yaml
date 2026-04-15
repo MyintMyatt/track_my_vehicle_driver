@@ -39,6 +39,8 @@ dependencies:
   geolocator: ^14.0.2
   tracelet: ^1.8.10
   flutter_map_location_marker: ^10.2.0
+  flutter_map_marker_popup: ^8.1.0
+  stomp_dart_client: ^3.0.1
 
 dev_dependencies:
   flutter_test:
